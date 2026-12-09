@@ -1,6 +1,6 @@
 module github.com/asecurityteam/runhttp
 
-go 1.24
+go 1.27.5
 
 require (
 	github.com/asecurityteam/component-connstate v0.2.4
